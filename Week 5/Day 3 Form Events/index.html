@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Form Events -->
+
+    <form id="myform">
+        <input type="text" id="name" placeholder="enter your name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="Message"></p>
+
+    <input type=" text" id="username" placeholder="Type here....">
+    <p id="previewText"></p>
+
+    <input type="text" id="email" placeholder="Email">
+
+    <!-- Change -->
+
+    <select id="contry">
+        <option>india</option>
+        <option>USA</option>
+        <option>UK</option>
+    </select>
+
+
+    <!-- Blur -->
+
+   <input type="text" id="age" placeholder="Enter age">
+
+
+   <!-- Reset -->
+
+
+   <form id="signup"> 
+   <input type="text" placeholder="Name"> 
+   <button type="reset">Reset</button> 
+   </form>
+
+
+
+
+    <script>
+        const form =document.getElementById('myform')
+        const nameinput =document.getElementById('name')
+        const Message =document.getElementById('Message')
+
+        form.addEventListener('submit', function(e){
+            event.preventDefault() //stop page reload
+            Message.textContent = 'Hello' + nameinput.value
+
+        })
+
+        document.getElementById('username').addEventListener('input',function(){
+         document.getElementById("previewText").textContent=this.value;
+        });
+        
+
+        document.getElementById("email").addEventListener("focus",function(){
+            this.style.backgroundColor="lightyellow";
+            this.style.color="red"
+
+
+        });
+
+
+        document.getElementById("country").addEventListener("change",function(){
+            alert("You selected" +this.value);
+        });
+
+        
+          
+        document.getElementById("age").addEventListener("blur", function(){ 
+        alert("You left the input field!"); 
+
+        });
+
+
+
+        document.getElementById("signup").addEventListener("reset", function(){ 
+        alert("Form cleared!"); 
+        });
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

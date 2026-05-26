@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1 id="txt">  Hello world</h1>
+
+    <input type="txt"  name="gender" value="male">
+    <input type="txt"  name="gender" value="male">
+
+    <p class="para">first paragraph</p>
+    <p class="para">Second paragraph</p>
+
+    <div id="title" ></div>
+
+    <p class="info">Hello</p>
+    <p class="info">World</p>
+    <p class="info">Greet</p>
+    <p class="info">New</p>
+
+
+
+    
+<script>
+
+
+
+    // <!-- Get Element by id -->
+
+
+    const heading = document.getElementById('txt')
+    heading.textContent = "New text"
+    heading.style.color = "blue"
+    heading.style.backgroundColor = "grey"
+
+
+    // <!-- Get Element by Name -->
+
+    const genderoption = document.getElementsByName('gender')
+    genderoption[0].style.backgroundColor = 'green'
+    genderoption[1].style.border = '1px solid red'
+    genderoption[1].style.color = 'blue'
+
+    
+    // <!-- Get Element by Classname-->
+
+    const paragraph = document.getElementsByClassName('para')
+    paragraph[0].style.backgroundColor="green"
+    paragraph[1].style.backgroundColor="blue"
+ 
+
+    // QuarySelector
+
+    const head = document.querySelector('#title')
+    head.innerHTML ='<p> This is first content for greet </p>'
+    head.style.color = 'red'
+    
+
+    let infoText = document.querySelectorAll(".info");
+    infoText.forEach((item)=>{
+        item.textContent = 'Change text'
+    })
+
+
+    
+
+
+
+</script>
+
+</body>
+</html>

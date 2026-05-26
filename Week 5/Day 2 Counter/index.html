@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="counter">0</h1>
+    <button onclick="increase()">Increment</button>
+    <button onclick="decrease()">Decrement</button>
+
+    <script>
+
+
+        let num = 0
+        function increase(){
+            num++
+            document.getElementById('counter').textContent = num  
+        }
+        function decrease(){
+            num--
+            document.getElementById('counter').textContent = num
+        }
+
+        
+
+
+</script>
+
+
+    
+</body>
+</html>

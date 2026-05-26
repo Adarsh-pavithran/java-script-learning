@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        const user ='jithin'
+        localStorage.setItem('username',user)
+
+        const data ={
+            username:'adarsh',
+            age:21,
+            city:'calicut'
+        }
+        const Jsobj = JSON.parse(jsondata)
+        localStorage.setItem('data' ,JSON.stringify(data))
+        const showdata =localStorage.getItem('data')
+        // localStorage.removeItem('data')
+        console.log(JSON.parse(showdata))
+        localStorage.clear()
+
+
+    </script>
+        
+    
+</body>
+</html>
+
